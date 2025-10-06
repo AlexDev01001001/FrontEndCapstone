@@ -25,8 +25,8 @@ const Footer = () => {
                 <img src={fb} alt="Facebook" className="w-8 h-8" />
             </a>
         </div> 
-        <a className="text-2xl text-white cursor-pointer hover:underline font-itcmedium">EVENTOS</a>
-        <a className="text-2xl text-white cursor-pointer hover:underline font-itcmedium">PÁGINA PRINCIPAL</a>
+        <a href="/eventos" className="text-2xl text-white cursor-pointer hover:underline font-itcmedium">EVENTOS</a>
+        <a href="/" className="text-2xl text-white cursor-pointer hover:underline font-itcmedium">PÁGINA PRINCIPAL</a>
 
     </div>
     )
